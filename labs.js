@@ -25,7 +25,7 @@
     container.innerHTML = `
       <div class="lab-header">
         <div>
-          <span class="meta-pill sky">INTERACTIVE EXPLORER</span>
+          <span class="meta-pill sky">🔬 INTERACTIVE EXPLORER</span>
           <h3>${config.title}</h3>
         </div>
       </div>
@@ -394,11 +394,11 @@
                 var bw = 55 + sc * 55, bh = 38 + sc * 58;
                 var x0 = 90 - bw / 2, y0 = 155 - bh;
                 st.querySelector('#ch2BoxSvg').innerHTML = '<svg viewBox="0 0 210 185" width="205">' +
-                  '<polygon points="' + x0 + ',' + y0 + ' ' + (x0 + bw) + ',' + y0 + ' ' + (x0 + bw + 26) + ',' + (y0 - 20) + ' ' + (x0 + 26) + ',' + (y0 - 20) + '" fill="rgba(41,151,255,0.22)" stroke="#2997ff" stroke-width="1.6"/>' +
-                  '<rect x="' + x0 + '" y="' + y0 + '" width="' + bw + '" height="' + bh + '" fill="rgba(41,151,255,0.34)" stroke="#2997ff" stroke-width="1.6"/>' +
-                  '<polygon points="' + (x0 + bw) + ',' + y0 + ' ' + (x0 + bw + 26) + ',' + (y0 - 20) + ' ' + (x0 + bw + 26) + ',' + (y0 + bh - 20) + ' ' + (x0 + bw) + ',' + (y0 + bh) + '" fill="rgba(41,151,255,0.16)" stroke="#2997ff" stroke-width="1.6"/>' +
+                  '<polygon points="' + x0 + ',' + y0 + ' ' + (x0 + bw) + ',' + y0 + ' ' + (x0 + bw + 26) + ',' + (y0 - 20) + ' ' + (x0 + 26) + ',' + (y0 - 20) + '" fill="rgba(37,99,235,0.22)" stroke="#2563eb" stroke-width="1.6"/>' +
+                  '<rect x="' + x0 + '" y="' + y0 + '" width="' + bw + '" height="' + bh + '" fill="rgba(37,99,235,0.34)" stroke="#2563eb" stroke-width="1.6"/>' +
+                  '<polygon points="' + (x0 + bw) + ',' + y0 + ' ' + (x0 + bw + 26) + ',' + (y0 - 20) + ' ' + (x0 + bw + 26) + ',' + (y0 + bh - 20) + ' ' + (x0 + bw) + ',' + (y0 + bh) + '" fill="rgba(37,99,235,0.16)" stroke="#2563eb" stroke-width="1.6"/>' +
                   '<text x="' + (x0 + bw / 2) + '" y="' + (y0 + bh + 16) + '" font-size="11" font-weight="700" text-anchor="middle" fill="currentColor">' + w + ' cm</text>' +
-                  '<text x="' + (x0 + bw + 34) + '" y="' + (y0 + bh / 2) + '" font-size="11" font-weight="700" fill="#2997ff">h=' + h + '</text>' +
+                  '<text x="' + (x0 + bw + 34) + '" y="' + (y0 + bh / 2) + '" font-size="11" font-weight="700" fill="#2563eb">h=' + h + '</text>' +
                   '</svg>';
                 tex(st);
               }
@@ -446,8 +446,8 @@
                 var eqL = (x + 2) * (x + 2), eqR = x * x + 4;
                 st.querySelector('#ch3TestBanner').innerHTML = 'At $x = ' + x + '$: Identity gives $' + idL + ' = ' + idR + '$ &nbsp;|&nbsp; Fake identity gives $' + eqL + (eqL === eqR ? ' = ' : ' \\neq ') + eqR + '$';
                 st.querySelector('#ch3TestOut').innerHTML =
-                  '<div style="padding:12px;border-radius:12px;background:rgba(41,151,255,0.16);border:1px solid rgba(41,151,255,0.35)"><strong>Identity:</strong> $(x+2)^2 \\equiv x^2+4x+4$<br>L.H.S. $= ' + idL + '$, R.H.S. $= ' + idR + '$ (Always equal!)</div>' +
-                  '<div style="padding:12px;border-radius:12px;background:' + (eqL === eqR ? 'rgba(255,149,0,0.16);border:1px solid rgba(255,149,0,0.38)' : 'rgba(255,69,58,0.16);border:1px solid rgba(255,69,58,0.38)') + '"><strong>NOT an identity:</strong> $(x+2)^2 = x^2+4$<br>L.H.S. $= ' + eqL + '$, R.H.S. $= ' + eqR + '$ ' + (eqL === eqR ? '(Only matches at $x=0$!)' : '(Counter-example proved!)') + '</div>';
+                  '<div style="padding:12px;border-radius:12px;background:rgba(37,99,235,0.16);border:1px solid rgba(37,99,235,0.35)"><strong>Identity:</strong> $(x+2)^2 \\equiv x^2+4x+4$<br>L.H.S. $= ' + idL + '$, R.H.S. $= ' + idR + '$ (Always equal!)</div>' +
+                  '<div style="padding:12px;border-radius:12px;background:' + (eqL === eqR ? 'rgba(234,88,12,0.16);border:1px solid rgba(234,88,12,0.38)' : 'rgba(220,38,38,0.16);border:1px solid rgba(220,38,38,0.38)') + '"><strong>NOT an identity:</strong> $(x+2)^2 = x^2+4$<br>L.H.S. $= ' + eqL + '$, R.H.S. $= ' + eqR + '$ ' + (eqL === eqR ? '(Only matches at $x=0$!)' : '(Counter-example proved!)') + '</div>';
                 tex(st);
               }
               st.querySelector('#ch3X').addEventListener('input', upd);
@@ -489,13 +489,13 @@
                   '<div class="stat-mini"><small>2 Strips (2ab)</small><strong>' + (2 * a * b) + ' m²</strong></div>' +
                   '<div class="stat-mini"><small>Corner Tile b²</small><strong>' + (b * b) + ' m²</strong></div>';
                 st.querySelector('#ch3GeoSvg').innerHTML = '<svg viewBox="0 0 175 175" width="170">' +
-                  '<rect x="12" y="12" width="' + wa + '" height="' + wa + '" fill="#2997ff" fill-opacity="0.28" stroke="#2997ff" stroke-width="1.6"/>' +
+                  '<rect x="12" y="12" width="' + wa + '" height="' + wa + '" fill="#2563eb" fill-opacity="0.28" stroke="#2563eb" stroke-width="1.6"/>' +
                   '<text x="' + (12 + wa / 2) + '" y="' + (16 + wa / 2) + '" font-size="11" font-weight="700" text-anchor="middle" fill="currentColor">a²=' + (a * a) + '</text>' +
-                  '<rect x="' + (12 + wa) + '" y="12" width="' + wb + '" height="' + wa + '" fill="#8b89ff" fill-opacity="0.28" stroke="#8b89ff" stroke-width="1.6"/>' +
+                  '<rect x="' + (12 + wa) + '" y="12" width="' + wb + '" height="' + wa + '" fill="#6366f1" fill-opacity="0.28" stroke="#6366f1" stroke-width="1.6"/>' +
                   '<text x="' + (12 + wa + wb / 2) + '" y="' + (16 + wa / 2) + '" font-size="10" font-weight="700" text-anchor="middle" fill="currentColor">ab=' + (a * b) + '</text>' +
-                  '<rect x="12" y="' + (12 + wa) + '" width="' + wa + '" height="' + wb + '" fill="#8b89ff" fill-opacity="0.28" stroke="#8b89ff" stroke-width="1.6"/>' +
+                  '<rect x="12" y="' + (12 + wa) + '" width="' + wa + '" height="' + wb + '" fill="#6366f1" fill-opacity="0.28" stroke="#6366f1" stroke-width="1.6"/>' +
                   '<text x="' + (12 + wa / 2) + '" y="' + (16 + wa + wb / 2) + '" font-size="10" font-weight="700" text-anchor="middle" fill="currentColor">ab=' + (a * b) + '</text>' +
-                  '<rect x="' + (12 + wa) + '" y="' + (12 + wa) + '" width="' + wb + '" height="' + wb + '" fill="#30d158" fill-opacity="0.28" stroke="#30d158" stroke-width="1.6"/>' +
+                  '<rect x="' + (12 + wa) + '" y="' + (12 + wa) + '" width="' + wb + '" height="' + wb + '" fill="#16a34a" fill-opacity="0.28" stroke="#16a34a" stroke-width="1.6"/>' +
                   '<text x="' + (12 + wa + wb / 2) + '" y="' + (16 + wa + wb / 2) + '" font-size="9.5" font-weight="700" text-anchor="middle" fill="currentColor">b²=' + (b * b) + '</text>' +
                   '</svg>';
                 tex(st);
@@ -537,17 +537,17 @@
                 var u = 14;
                 if (!rearranged) {
                   st.querySelector('#ch3DiffSvg').innerHTML = '<svg viewBox="0 0 185 150" width="180">' +
-                    '<rect x="18" y="16" width="' + (a * u) + '" height="' + ((a - b) * u) + '" fill="#2997ff" fill-opacity="0.28" stroke="#2997ff" stroke-width="1.6"/>' +
-                    '<rect x="18" y="' + (16 + (a - b) * u) + '" width="' + ((a - b) * u) + '" height="' + (b * u) + '" fill="#8b89ff" fill-opacity="0.28" stroke="#8b89ff" stroke-width="1.6"/>' +
-                    '<rect x="' + (18 + (a - b) * u) + '" y="' + (16 + (a - b) * u) + '" width="' + (b * u) + '" height="' + (b * u) + '" fill="none" stroke="#ff453a" stroke-dasharray="4 3" stroke-width="1.5"/>' +
-                    '<text x="' + (18 + (a - b) * u + b * u / 2) + '" y="' + (16 + (a - b) * u + b * u / 2 + 4) + '" font-size="10" text-anchor="middle" fill="#ff453a">−b²</text>' +
+                    '<rect x="18" y="16" width="' + (a * u) + '" height="' + ((a - b) * u) + '" fill="#2563eb" fill-opacity="0.28" stroke="#2563eb" stroke-width="1.6"/>' +
+                    '<rect x="18" y="' + (16 + (a - b) * u) + '" width="' + ((a - b) * u) + '" height="' + (b * u) + '" fill="#6366f1" fill-opacity="0.28" stroke="#6366f1" stroke-width="1.6"/>' +
+                    '<rect x="' + (18 + (a - b) * u) + '" y="' + (16 + (a - b) * u) + '" width="' + (b * u) + '" height="' + (b * u) + '" fill="none" stroke="#dc2626" stroke-dasharray="4 3" stroke-width="1.5"/>' +
+                    '<text x="' + (18 + (a - b) * u + b * u / 2) + '" y="' + (16 + (a - b) * u + b * u / 2 + 4) + '" font-size="10" text-anchor="middle" fill="#dc2626">−b²</text>' +
                     '</svg>';
                 } else {
                   st.querySelector('#ch3DiffSvg').innerHTML = '<svg viewBox="0 0 190 150" width="185">' +
-                    '<rect x="14" y="34" width="' + (a * u) + '" height="' + ((a - b) * u) + '" fill="#2997ff" fill-opacity="0.28" stroke="#2997ff" stroke-width="1.6"/>' +
-                    '<rect x="' + (14 + a * u) + '" y="34" width="' + (b * u) + '" height="' + ((a - b) * u) + '" fill="#8b89ff" fill-opacity="0.28" stroke="#8b89ff" stroke-width="1.6"/>' +
+                    '<rect x="14" y="34" width="' + (a * u) + '" height="' + ((a - b) * u) + '" fill="#2563eb" fill-opacity="0.28" stroke="#2563eb" stroke-width="1.6"/>' +
+                    '<rect x="' + (14 + a * u) + '" y="34" width="' + (b * u) + '" height="' + ((a - b) * u) + '" fill="#6366f1" fill-opacity="0.28" stroke="#6366f1" stroke-width="1.6"/>' +
                     '<text x="' + (14 + (a + b) * u / 2) + '" y="24" font-size="11" font-weight="700" text-anchor="middle" fill="currentColor">a + b = ' + (a + b) + '</text>' +
-                    '<text x="14" y="' + (34 + (a - b) * u + 18) + '" font-size="11" font-weight="700" fill="#2997ff">height = a − b = ' + (a - b) + '</text>' +
+                    '<text x="14" y="' + (34 + (a - b) * u + 18) + '" font-size="11" font-weight="700" fill="#2563eb">height = a − b = ' + (a - b) + '</text>' +
                     '</svg>';
                 }
                 tex(st);
@@ -733,7 +733,7 @@
                 });
                 st.querySelector('#ch4SubBanner').innerHTML = arr[cur - 1];
                 st.querySelector('#ch4SubSteps').innerHTML = arr.slice(0, cur).map(function (s) {
-                  return '<div style="padding:5px 0;border-bottom:1px dashed var(--border-dark-subtle)">' + s + '</div>';
+                  return '<div style="padding:5px 0;border-bottom:1px dashed #e2e8f0">' + s + '</div>';
                 }).join('');
                 st.querySelector('#ch4NextBtn').disabled = cur >= arr.length;
                 tex(st);
@@ -775,12 +775,12 @@
                       <button class="btn btn-sm btn-subtle" data-preset="parallel">No Solution</button>
                       <button class="btn btn-sm btn-subtle" data-preset="same">Infinitely Many</button>
                     </div>
-                    <div style="color:#2997ff;font-weight:700;margin-bottom:6px">Line 1: $y = m_1 x + c_1$</div>
+                    <div style="color:#2563eb;font-weight:700;margin-bottom:6px">Line 1: $y = m_1 x + c_1$</div>
                     <div class="lab-controls">
                       <div class="lab-control-group"><label>$m_1 =$ <span id="ch5M1Val" class="font-mono">1</span></label><input type="range" id="ch5M1" min="-3" max="3" step="0.5" value="1"></div>
                       <div class="lab-control-group"><label>$c_1 =$ <span id="ch5C1Val" class="font-mono">1</span></label><input type="range" id="ch5C1" min="-4" max="4" step="1" value="1"></div>
                     </div>
-                    <div style="color:#ff7a2f;font-weight:700;margin:8px 0 6px">Line 2: $y = m_2 x + c_2$</div>
+                    <div style="color:#ea580c;font-weight:700;margin:8px 0 6px">Line 2: $y = m_2 x + c_2$</div>
                     <div class="lab-controls" style="margin-bottom:0">
                       <div class="lab-control-group"><label>$m_2 =$ <span id="ch5M2Val" class="font-mono">-1</span></label><input type="range" id="ch5M2" min="-3" max="3" step="0.5" value="-1"></div>
                       <div class="lab-control-group"><label>$c_2 =$ <span id="ch5C2Val" class="font-mono">3</span></label><input type="range" id="ch5C2" min="-4" max="4" step="1" value="3"></div>
@@ -799,8 +799,8 @@
                 function sy(y) { return H - pad - ((y + 5) / 10) * (H - 2 * pad); }
                 var grid = '';
                 for (var i = -5; i <= 5; i++) {
-                  grid += '<line x1="' + sx(i) + '" y1="' + sy(-5) + '" x2="' + sx(i) + '" y2="' + sy(5) + '" stroke="rgba(255,255,255,0.12)"/>' +
-                    '<line x1="' + sx(-5) + '" y1="' + sy(i) + '" x2="' + sx(5) + '" y2="' + sy(i) + '" stroke="rgba(255,255,255,0.12)"/>';
+                  grid += '<line x1="' + sx(i) + '" y1="' + sy(-5) + '" x2="' + sx(i) + '" y2="' + sy(5) + '" stroke="rgba(15,23,42,0.12)"/>' +
+                    '<line x1="' + sx(-5) + '" y1="' + sy(i) + '" x2="' + sx(5) + '" y2="' + sy(i) + '" stroke="rgba(15,23,42,0.12)"/>';
                 }
                 var interDot = '', kicker = '', statusHtml = '';
                 var eqText = '$\\begin{cases} y = ' + m1 + 'x + (' + c1 + ') \\\\ y = ' + m2 + 'x + (' + c2 + ') \\end{cases}$ &nbsp;→&nbsp; ';
@@ -816,14 +816,14 @@
                   var xi = (c2 - c1) / (m1 - m2), yi = m1 * xi + c1;
                   kicker = '1 UNIQUE SOLUTION · INTERSECTING LINES';
                   statusHtml = eqText + 'Intersection: $x = ' + (Math.round(xi * 100) / 100) + ', \\; y = ' + (Math.round(yi * 100) / 100) + '$';
-                  if (xi >= -5 && xi <= 5 && yi >= -5 && yi <= 5) interDot = '<circle cx="' + sx(xi) + '" cy="' + sy(yi) + '" r="5" fill="#30d158" stroke="#fff" stroke-width="1.8"/>';
+                  if (xi >= -5 && xi <= 5 && yi >= -5 && yi <= 5) interDot = '<circle cx="' + sx(xi) + '" cy="' + sy(yi) + '" r="5" fill="#16a34a" stroke="#ffffff" stroke-width="1.8"/>';
                 }
                 st.querySelector('#ch5GraphWrap').innerHTML =
                   '<svg viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '">' + grid +
-                  '<line x1="' + sx(-5) + '" y1="' + sy(0) + '" x2="' + sx(5) + '" y2="' + sy(0) + '" stroke="rgba(255,255,255,0.45)" stroke-width="1.5"/>' +
-                  '<line x1="' + sx(0) + '" y1="' + sy(-5) + '" x2="' + sx(0) + '" y2="' + sy(5) + '" stroke="rgba(255,255,255,0.45)" stroke-width="1.5"/>' +
-                  '<line x1="' + sx(-5) + '" y1="' + sy(m1 * -5 + c1) + '" x2="' + sx(5) + '" y2="' + sy(m1 * 5 + c1) + '" stroke="#2997ff" stroke-width="2.6"/>' +
-                  '<line x1="' + sx(-5) + '" y1="' + sy(m2 * -5 + c2) + '" x2="' + sx(5) + '" y2="' + sy(m2 * 5 + c2) + '" stroke="#ff7a2f" stroke-width="2.4" stroke-dasharray="' + (m1 === m2 && c1 === c2 ? '6 4' : 'none') + '"/>' +
+                  '<line x1="' + sx(-5) + '" y1="' + sy(0) + '" x2="' + sx(5) + '" y2="' + sy(0) + '" stroke="rgba(15,23,42,0.45)" stroke-width="1.5"/>' +
+                  '<line x1="' + sx(0) + '" y1="' + sy(-5) + '" x2="' + sx(0) + '" y2="' + sy(5) + '" stroke="rgba(15,23,42,0.45)" stroke-width="1.5"/>' +
+                  '<line x1="' + sx(-5) + '" y1="' + sy(m1 * -5 + c1) + '" x2="' + sx(5) + '" y2="' + sy(m1 * 5 + c1) + '" stroke="#2563eb" stroke-width="2.6"/>' +
+                  '<line x1="' + sx(-5) + '" y1="' + sy(m2 * -5 + c2) + '" x2="' + sx(5) + '" y2="' + sy(m2 * 5 + c2) + '" stroke="#ea580c" stroke-width="2.4" stroke-dasharray="' + (m1 === m2 && c1 === c2 ? '6 4' : 'none') + '"/>' +
                   interDot + '</svg>';
                 st.querySelector('#ch5Kicker').textContent = kicker;
                 st.querySelector('#ch5Status').innerHTML = statusHtml;
@@ -882,13 +882,13 @@
                 function sx(x) { return padL + (x / 14) * (W - padL - padR); }
                 function sy(y) { return H - padB - (y / 300) * (H - padT - padB); }
                 st.querySelector('#ch5PlanSvg').innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '">' +
-                  '<line x1="' + padL + '" y1="' + sy(0) + '" x2="' + sx(14) + '" y2="' + sy(0) + '" stroke="rgba(255,255,255,0.45)" stroke-width="1.4"/>' +
-                  '<line x1="' + padL + '" y1="' + sy(0) + '" x2="' + padL + '" y2="' + padT + '" stroke="rgba(255,255,255,0.45)" stroke-width="1.4"/>' +
-                  '<line x1="' + sx(0) + '" y1="' + sy(fA) + '" x2="' + sx(14) + '" y2="' + sy(fA + 14 * rA) + '" stroke="#2997ff" stroke-width="2.5"/>' +
-                  '<line x1="' + sx(0) + '" y1="' + sy(fB) + '" x2="' + sx(14) + '" y2="' + sy(fB + 14 * rB) + '" stroke="#ff7a2f" stroke-width="2.5"/>' +
-                  '<line x1="' + sx(gb) + '" y1="' + sy(0) + '" x2="' + sx(gb) + '" y2="' + padT + '" stroke="#a1a1a6" stroke-dasharray="4 3"/>' +
-                  '<circle cx="' + sx(xInt) + '" cy="' + sy(yInt) + '" r="4.5" fill="#30d158" stroke="#fff" stroke-width="1.5"/>' +
-                  '<text x="' + sx(gb) + '" y="' + (H - 8) + '" font-size="10" text-anchor="middle" fill="#f5f5f7">' + gb + ' GB</text>' +
+                  '<line x1="' + padL + '" y1="' + sy(0) + '" x2="' + sx(14) + '" y2="' + sy(0) + '" stroke="rgba(15,23,42,0.45)" stroke-width="1.4"/>' +
+                  '<line x1="' + padL + '" y1="' + sy(0) + '" x2="' + padL + '" y2="' + padT + '" stroke="rgba(15,23,42,0.45)" stroke-width="1.4"/>' +
+                  '<line x1="' + sx(0) + '" y1="' + sy(fA) + '" x2="' + sx(14) + '" y2="' + sy(fA + 14 * rA) + '" stroke="#2563eb" stroke-width="2.5"/>' +
+                  '<line x1="' + sx(0) + '" y1="' + sy(fB) + '" x2="' + sx(14) + '" y2="' + sy(fB + 14 * rB) + '" stroke="#ea580c" stroke-width="2.5"/>' +
+                  '<line x1="' + sx(gb) + '" y1="' + sy(0) + '" x2="' + sx(gb) + '" y2="' + padT + '" stroke="#64748b" stroke-dasharray="4 3"/>' +
+                  '<circle cx="' + sx(xInt) + '" cy="' + sy(yInt) + '" r="4.5" fill="#16a34a" stroke="#ffffff" stroke-width="1.5"/>' +
+                  '<text x="' + sx(gb) + '" y="' + (H - 8) + '" font-size="10" text-anchor="middle" fill="#1e293b">' + gb + ' GB</text>' +
                   '</svg>';
                 tex(st);
               }
@@ -971,11 +971,11 @@
               var pw = W - padL - padR, ph = H - padT - padB, bw = pw / 4;
               var bars = freqs.map(function (f, i) {
                 var bh = (f / 32) * ph, x = padL + i * bw, y = padT + ph - bh;
-                return '<rect x="' + x + '" y="' + y + '" width="' + bw + '" height="' + bh + '" fill="#a78bfa" fill-opacity="0.38" stroke="#a78bfa" stroke-width="1.8"/>' +
-                  '<text x="' + (x + bw / 2) + '" y="' + (y - 5) + '" font-size="10.5" font-weight="700" text-anchor="middle" fill="#f5f5f7">' + f + '</text>';
+                return '<rect x="' + x + '" y="' + y + '" width="' + bw + '" height="' + bh + '" fill="#7c3aed" fill-opacity="0.38" stroke="#7c3aed" stroke-width="1.8"/>' +
+                  '<text x="' + (x + bw / 2) + '" y="' + (y - 5) + '" font-size="10.5" font-weight="700" text-anchor="middle" fill="#1e293b">' + f + '</text>';
               }).join('');
               var xLbls = bounds.map(function (b, i) {
-                return '<text x="' + (padL + i * bw) + '" y="' + (padT + ph + 15) + '" font-size="10" text-anchor="middle" fill="#a1a1a6">' + b + '</text>';
+                return '<text x="' + (padL + i * bw) + '" y="' + (padT + ph + 15) + '" font-size="10" text-anchor="middle" fill="#64748b">' + b + '</text>';
               }).join('');
               st.innerHTML = `
                 <div class="lab-dark-banner">
@@ -993,7 +993,7 @@
                   <div class="study-figure-card" style="margin-top:0">
                     <div class="study-figure-head">
                       <span class="meta-pill amber">From S2 Ch. 7 Summary</span>
-                      <span style="font-size:12px;color:#6e6e73">Click image to zoom</span>
+                      <span style="font-size:12px;color:#64748b">Click image to zoom</span>
                     </div>
                     <img src="assets/ch7-class-boundaries.png" alt="Class boundaries, limits, and class mark diagram" class="study-figure-img" data-zoom-title="Ch. 7 Summary: Class Boundaries, Limits & Class Mark">
                     <img src="assets/ch7-histogram-dont.png" alt="Never mark class limits on histogram horizontal axis" class="study-figure-img" style="max-height:175px" data-zoom-title="Ch. 7 Summary: Histogram Do's and Don'ts">
@@ -1014,8 +1014,8 @@
               var pts = allF.map(function (f, i) { return (padL + (i + 0.5) * (pw / 6)) + ',' + (padT + ph - (f / 32) * ph); }).join(' ');
               var dots = allF.map(function (f, i) {
                 var cx = padL + (i + 0.5) * (pw / 6), cy = padT + ph - (f / 32) * ph, ex = (i === 0 || i === 5);
-                return '<circle cx="' + cx + '" cy="' + cy + '" r="' + (ex ? 5 : 3.5) + '" fill="' + (ex ? '#ff453a' : '#a78bfa') + '"/>' +
-                  '<text x="' + cx + '" y="' + (padT + ph + 15) + '" font-size="10" font-weight="' + (ex ? '800' : '400') + '" text-anchor="middle" fill="' + (ex ? '#ff453a' : '#a1a1a6') + '">' + allMarks[i] + '</text>';
+                return '<circle cx="' + cx + '" cy="' + cy + '" r="' + (ex ? 5 : 3.5) + '" fill="' + (ex ? '#dc2626' : '#7c3aed') + '"/>' +
+                  '<text x="' + cx + '" y="' + (padT + ph + 15) + '" font-size="10" font-weight="' + (ex ? '800' : '400') + '" text-anchor="middle" fill="' + (ex ? '#dc2626' : '#64748b') + '">' + allMarks[i] + '</text>';
               }).join('');
               st.innerHTML = `
                 <div class="lab-dark-banner">
@@ -1027,7 +1027,7 @@
                     <svg viewBox="0 0 ${W} ${H}" width="100%">
                       <line x1="${padL}" y1="${padT + ph}" x2="${W - padR}" y2="${padT + ph}" stroke="currentColor" stroke-width="1.5"/>
                       <line x1="${padL}" y1="${padT}" x2="${padL}" y2="${padT + ph}" stroke="currentColor" stroke-width="1.5"/>
-                      <polyline fill="none" stroke="#a78bfa" stroke-width="2.4" points="${pts}"/>
+                      <polyline fill="none" stroke="#7c3aed" stroke-width="2.4" points="${pts}"/>
                       ${dots}
                     </svg>
                   </div>
@@ -1075,13 +1075,13 @@
                 var pts = cfs.map(function (c, i) { return (padL + 14 + (i / 4) * (pw - 24)) + ',' + (padT + ph - (c / 80) * ph); }).join(' ');
                 var dots = cfs.map(function (c, i) {
                   var cx = padL + 14 + (i / 4) * (pw - 24), cy = padT + ph - (c / 80) * ph;
-                  return '<circle cx="' + cx + '" cy="' + cy + '" r="' + (i === cfIdx ? 5.5 : 3.5) + '" fill="' + (i === cfIdx ? '#ff453a' : '#a78bfa') + '"/>' +
-                    '<text x="' + cx + '" y="' + (padT + ph + 14) + '" font-size="9.5" text-anchor="middle" fill="#a1a1a6">' + bounds[i] + '</text>';
+                  return '<circle cx="' + cx + '" cy="' + cy + '" r="' + (i === cfIdx ? 5.5 : 3.5) + '" fill="' + (i === cfIdx ? '#dc2626' : '#7c3aed') + '"/>' +
+                    '<text x="' + cx + '" y="' + (padT + ph + 14) + '" font-size="9.5" text-anchor="middle" fill="#64748b">' + bounds[i] + '</text>';
                 }).join('');
                 st.querySelector('#ch7CfSvg').innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="100%">' +
                   '<line x1="' + padL + '" y1="' + (padT + ph) + '" x2="' + (W - padR) + '" y2="' + (padT + ph) + '" stroke="currentColor" stroke-width="1.5"/>' +
                   '<line x1="' + padL + '" y1="' + padT + '" x2="' + padL + '" y2="' + (padT + ph) + '" stroke="currentColor" stroke-width="1.5"/>' +
-                  '<polyline fill="none" stroke="#a78bfa" stroke-width="2.4" points="' + pts + '"/>' + dots + '</svg>';
+                  '<polyline fill="none" stroke="#7c3aed" stroke-width="2.4" points="' + pts + '"/>' + dots + '</svg>';
                 tex(st);
               }
               st.querySelector('#ch7CfSlider').addEventListener('input', drawCf);
@@ -1118,20 +1118,20 @@
                     ? 'True zero-based axis: $80$ is $1.6\\times$ of $50$.'
                     : 'Truncated axis starting at $40$: $80$ visually looks <strong>$4\\times$ taller</strong> than $50$!';
                   st.querySelector('#ch7MisStage').innerHTML = '<div class="lab-grid-2"><svg viewBox="0 0 ' + W + ' ' + H + '" width="100%">' +
-                    '<text x="' + (padL - 6) + '" y="' + (padT + ph + 3) + '" font-size="10" text-anchor="end" fill="#a1a1a6">' + minY + '</text>' +
-                    '<text x="' + (padL - 6) + '" y="' + (padT + 6) + '" font-size="10" text-anchor="end" fill="#a1a1a6">80</text>' +
+                    '<text x="' + (padL - 6) + '" y="' + (padT + ph + 3) + '" font-size="10" text-anchor="end" fill="#64748b">' + minY + '</text>' +
+                    '<text x="' + (padL - 6) + '" y="' + (padT + 6) + '" font-size="10" text-anchor="end" fill="#64748b">80</text>' +
                     '<line x1="' + padL + '" y1="' + (padT + ph) + '" x2="' + (W - padR) + '" y2="' + (padT + ph) + '" stroke="currentColor" stroke-width="1.5"/>' +
                     '<line x1="' + padL + '" y1="' + padT + '" x2="' + padL + '" y2="' + (padT + ph) + '" stroke="currentColor" stroke-width="1.5"/>' +
-                    '<rect x="88" y="' + b1 + '" width="48" height="' + (padT + ph - b1) + '" fill="#636366"/><text x="112" y="' + (b1 - 5) + '" font-size="10.5" text-anchor="middle" fill="currentColor">50</text>' +
-                    '<rect x="190" y="' + b2 + '" width="48" height="' + (padT + ph - b2) + '" fill="#a78bfa"/><text x="214" y="' + (b2 - 5) + '" font-size="10.5" text-anchor="middle" fill="currentColor">80</text>' +
+                    '<rect x="88" y="' + b1 + '" width="48" height="' + (padT + ph - b1) + '" fill="#64748b"/><text x="112" y="' + (b1 - 5) + '" font-size="10.5" text-anchor="middle" fill="currentColor">50</text>' +
+                    '<rect x="190" y="' + b2 + '" width="48" height="' + (padT + ph - b2) + '" fill="#7c3aed"/><text x="214" y="' + (b2 - 5) + '" font-size="10.5" text-anchor="middle" fill="currentColor">80</text>' +
                     '</svg><div><p style="margin:0;font-size:14px">' + (startZero ? 'Starting at $0$ preserves true bar height ratios ($80/50 = 1.6$).' : 'Omitting $0–40$ exaggerates a $60\\%$ increase into looking like $400\\%$!') + '</p></div></div>';
                 } else {
                   st.querySelector('#ch7MisBanner').innerHTML = '2D Area Illusion: Doubling both width &amp; height makes Area B $= 4 \\times$ Area A even though value only doubled ($4 \\to 8$)!';
                   st.querySelector('#ch7MisStage').innerHTML = '<div class="lab-grid-2"><svg viewBox="0 0 ' + W + ' ' + H + '" width="100%">' +
                     '<line x1="' + padL + '" y1="' + (padT + ph) + '" x2="' + (W - padR) + '" y2="' + (padT + ph) + '" stroke="currentColor" stroke-width="1.5"/>' +
                     '<line x1="' + padL + '" y1="' + padT + '" x2="' + padL + '" y2="' + (padT + ph) + '" stroke="currentColor" stroke-width="1.5"/>' +
-                    '<rect x="80" y="' + (padT + ph - 55) + '" width="36" height="55" fill="#636366" fill-opacity="0.8"/><text x="98" y="' + (padT + ph - 60) + '" font-size="10" text-anchor="middle" fill="currentColor">4 branches</text>' +
-                    '<rect x="175" y="' + (padT + ph - 110) + '" width="72" height="110" fill="#ff453a" fill-opacity="0.72"/><text x="211" y="' + (padT + ph - 115) + '" font-size="10" text-anchor="middle" fill="currentColor">8 branches (4× area!)</text>' +
+                    '<rect x="80" y="' + (padT + ph - 55) + '" width="36" height="55" fill="#64748b" fill-opacity="0.8"/><text x="98" y="' + (padT + ph - 60) + '" font-size="10" text-anchor="middle" fill="currentColor">4 branches</text>' +
+                    '<rect x="175" y="' + (padT + ph - 110) + '" width="72" height="110" fill="#dc2626" fill-opacity="0.72"/><text x="211" y="' + (padT + ph - 115) + '" font-size="10" text-anchor="middle" fill="currentColor">8 branches (4× area!)</text>' +
                     '</svg><div><p style="margin:0;font-size:14px">Always keep bar widths equal so readers compare heights, not areas!</p></div></div>';
                 }
                 tex(st);
@@ -1247,7 +1247,7 @@
                   '<rect x="' + (xCup + 3) + '" y="' + (yBottom - espH) + '" width="' + (wCup - 6) + '" height="' + espH + '" fill="#6B3E26" fill-opacity="' + darkAlpha + '"/>' +
                   '<rect x="' + xCup + '" y="' + yTop + '" width="' + wCup + '" height="' + hCup + '" rx="12" fill="none" stroke="currentColor" stroke-width="3"/>' +
                   '<text x="110" y="' + (yTop - 10) + '" font-size="11.5" font-weight="800" text-anchor="middle" fill="currentColor">' + vol + ' mL (' + ac + ':' + aw + ')</text>' +
-                  '<text x="110" y="196" font-size="10.5" font-weight="700" text-anchor="middle" fill="#a1a1a6">Coffee ' + (ac * 30) + ' mL + Water ' + (aw * 30) + ' mL</text>' +
+                  '<text x="110" y="196" font-size="10.5" font-weight="700" text-anchor="middle" fill="#64748b">Coffee ' + (ac * 30) + ' mL + Water ' + (aw * 30) + ' mL</text>' +
                   '</svg>';
                 tex(st);
               }
@@ -1365,8 +1365,8 @@
                         '</svg><span style="font-size:12px;font-weight:700;margin-top:4px">' + lbl + '</span></div>';
                     }
                     visualHtml = '<div class="scale-stage-box">' +
-                      robotSvg(refH, '#8e8e93', 'Reference (' + actualCm + ' cm)') +
-                      robotSvg(modH, '#34d378', 'Scaled (' + modelCm + ' cm)') +
+                      robotSvg(refH, '#64748b', 'Reference (' + actualCm + ' cm)') +
+                      robotSvg(modH, '#16a34a', 'Scaled (' + modelCm + ' cm)') +
                       '</div>';
                   } else {
                     var imgH = Math.max(75, Math.min(240, Math.round(140 * (factor >= 1 ? 1 + (factor - 1) * 0.35 : Math.max(0.55, Math.sqrt(factor))))));
@@ -1386,7 +1386,7 @@
                     '<div class="lab-control-group"><label>Measured map route: <span id="ch8MapCmVal" class="font-mono">7.5</span> cm</label><input type="range" id="ch8MapCm" min="4" max="12" step="0.5" value="7.5"></div>' +
                     '<div class="lab-control-group"><label>Walking speed: <span id="ch8WalkVVal" class="font-mono">1.7</span> m/s</label><input type="range" id="ch8WalkV" min="1.0" max="2.5" step="0.1" value="1.7"></div>' +
                     '</div><div id="ch8MapStats" class="stat-mini-row"></div></div>' +
-                    '<div class="study-figure-card" style="margin-top:0"><div class="study-figure-head"><span class="meta-pill amber">From Ch. 8.3 Class Activity</span><span style="font-size:12px;color:#6e6e73">Click to zoom</span></div>' +
+                    '<div class="study-figure-card" style="margin-top:0"><div class="study-figure-head"><span class="meta-pill amber">From Ch. 8.3 Class Activity</span><span style="font-size:12px;color:#64748b">Click to zoom</span></div>' +
                     '<img src="assets/ch8-hkuga-map.png" alt="HKUGA College to Ocean Park MTR route map" class="study-figure-img" data-zoom-title="Ch. 8.3 Activity: School to Ocean Park Station Exit C (Scale 1 cm : 50 m)"></div></div>';
 
                   function updMap() {

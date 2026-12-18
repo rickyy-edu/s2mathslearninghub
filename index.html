@@ -3,67 +3,105 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>S2 Mathematics · Interactive Learning Studio — HKUGA College</title>
+  <title>S2 Maths Quest · HKUGA College</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="apple-nav" id="primaryHeader">
-    <div class="apple-nav-inner">
-      <button class="apple-brand" id="brandHomeBtn" type="button">
-        <span class="apple-brand-badge" aria-hidden="true">∑2</span>
-        <span class="apple-brand-title">S2 Mathematics</span>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <button class="brand-btn" id="homeBtn" type="button" aria-label="S2 Maths Quest Home">
+        <span class="brand-owl" aria-hidden="true">🦉</span>
+        <span class="brand-text">S2 Maths Quest</span>
       </button>
 
-      <nav class="apple-nav-links" id="primaryNavLinks" aria-label="Chapters and Quizzes"></nav>
-
-      <div class="apple-nav-actions">
-        <button class="apple-pill-btn apple-pill-subtle apple-pill-sm" id="openSearchBtn" type="button" title="Quick Search (/)">
-          <span aria-hidden="true">🔍</span>
-          <span>Search</span>
-          <kbd class="nav-kbd">/</kbd>
+      <div class="topbar-right">
+        <button class="top-chip chip-nav" id="chaptersBtn" type="button" aria-label="All Chapters">
+          <span class="chip-ico" aria-hidden="true">📚</span>
+          <span class="chip-lbl">Chapters</span>
         </button>
-        <button class="apple-pill-btn apple-pill-subtle apple-pill-sm" id="resetProgressBtn" type="button" title="Clear saved progress">Reset</button>
-        <button class="apple-hamburger" id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false">
-          <span></span><span></span><span></span>
+        <div class="top-chip chip-xp" id="xpChip" title="Experience points &amp; level">
+          <span class="chip-ico" aria-hidden="true">⭐</span>
+          <span id="xpVal">0 XP</span>
+          <span class="lv-pill" id="lvVal">Lv 1</span>
+        </div>
+        <div class="top-chip chip-streak" id="streakChip" title="Daily study streak">
+          <span class="chip-ico" aria-hidden="true">🔥</span>
+          <span id="streakVal">1</span>
+        </div>
+        <button class="top-chip chip-badge" id="badgesBtn" type="button" aria-label="My Badges">
+          <span class="chip-ico" aria-hidden="true">🏅</span>
+          <span class="chip-lbl" id="badgesCountLbl">0/9</span>
+        </button>
+        <button class="top-chip chip-search" id="openSearchBtn" type="button" aria-label="Quick Search (/)">
+          <span class="chip-ico" aria-hidden="true">🔍</span>
+          <span class="chip-lbl">Search</span>
         </button>
       </div>
     </div>
-    <div class="apple-scroll-progress" id="scrollProgress"></div>
   </header>
-
-  <div id="subnavSlot"></div>
-
-  <div class="apple-nav-drawer" id="mobileDrawer" aria-hidden="true">
-    <div class="apple-nav-drawer-inner" id="mobileDrawerInner"></div>
-  </div>
 
   <main id="mainContent"></main>
 
-  <!-- Spotlight Search Modal -->
-  <div class="apple-modal" id="searchModal" role="dialog" aria-modal="true" aria-label="Quick Topic Search">
-    <div class="apple-modal-card search-modal-card">
-      <div class="search-modal-bar">
-        <span class="search-modal-icon" aria-hidden="true">🔍</span>
-        <input type="search" id="searchInput" class="search-modal-input" placeholder="Search skills, identities, k-method, UT types..." autocomplete="off">
-        <button class="apple-pill-btn apple-pill-subtle apple-pill-sm" id="closeSearchBtn" type="button">Esc</button>
+  <!-- Slide-in Chapters Sheet -->
+  <div class="sheet-backdrop" id="chapterSheet" role="dialog" aria-modal="true" aria-label="Chapters Menu">
+    <div class="sheet-backdrop-hit" id="sheetBackdrop"></div>
+    <aside class="sheet-panel">
+      <div class="sheet-head">
+        <div>
+          <div class="eyebrow">CHOOSE A WORLD</div>
+          <strong>S2 Chapters &amp; Progress</strong>
+        </div>
+        <button class="btn btn-ghost btn-sm" id="closeSheetBtn" type="button" aria-label="Close Chapters Menu">✕</button>
       </div>
-      <div class="search-results-list" id="searchResults"></div>
+      <div class="sheet-body" id="chapterSheetBody"></div>
+    </aside>
+  </div>
+
+  <!-- Quick Topic Search Modal -->
+  <div class="modal-overlay" id="searchModal" role="dialog" aria-modal="true" aria-label="Quick Topic Search">
+    <div class="modal-card search-card">
+      <div class="search-bar">
+        <span class="search-ico" aria-hidden="true">🔍</span>
+        <input type="search" id="searchInput" class="search-input" placeholder="Search skills, identities, k-method, UT questions..." autocomplete="off">
+        <button class="btn btn-ghost btn-sm" id="closeSearchBtn" type="button">Esc</button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Badges Collection Modal -->
+  <div class="modal-overlay" id="badgesModal" role="dialog" aria-modal="true" aria-label="My Quest Badges">
+    <div class="modal-card badges-card">
+      <div class="modal-head">
+        <div>
+          <div class="eyebrow">ACHIEVEMENTS</div>
+          <h2>🏅 Your Quest Badges</h2>
+        </div>
+        <button class="btn btn-ghost btn-sm" id="closeBadgesBtn" type="button" aria-label="Close Badges">✕</button>
+      </div>
+      <div class="badges-grid" id="badgesGrid"></div>
     </div>
   </div>
 
   <!-- Study Diagram Lightbox -->
-  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Zoomed study diagram">
-    <div class="lightbox-sheet">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
-        <strong id="lightboxTitle" style="font-size:15px">Study Diagram</strong>
-        <button class="apple-pill-btn apple-pill-subtle apple-pill-sm" id="lightboxCloseBtn" type="button">✕ Close</button>
+  <div class="modal-overlay" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Zoomed study diagram">
+    <div class="modal-card lightbox-card">
+      <div class="modal-head">
+        <strong id="lightboxTitle">Study Diagram</strong>
+        <button class="btn btn-ghost btn-sm" id="lightboxCloseBtn" type="button">✕ Close</button>
       </div>
       <img id="lightboxImg" src="" alt="Zoomed study diagram">
     </div>
   </div>
+
+  <div class="toast-host" id="toastHost" aria-live="polite"></div>
+  <div class="confetti-host" id="confettiHost" aria-hidden="true"></div>
 
   <!-- Classic script tags (no ES modules) so file:// and HTTP both work cleanly -->
   <script src="data/chapters-meta.js"></script>
