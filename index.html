@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S2 Mathematics · Interactive Learning Studio — HKUGA College</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="apple-nav" id="primaryHeader">
+    <div class="apple-nav-inner">
+      <button class="apple-brand" id="brandHomeBtn" type="button">
+        <span class="apple-brand-badge" aria-hidden="true">∑2</span>
+        <span class="apple-brand-title">S2 Mathematics</span>
+      </button>
+
+      <nav class="apple-nav-links" id="primaryNavLinks" aria-label="Chapters and Quizzes"></nav>
+
+      <div class="apple-nav-actions">
+        <button class="apple-pill-btn apple-pill-subtle apple-pill-sm" id="openSearchBtn" type="button" title="Quick Search (/)">
+          <span aria-hidden="true">🔍</span>
+          <span>Search</span>
+          <kbd class="nav-kbd">/</kbd>
+        </button>
+        <button class="apple-pill-btn apple-pill-subtle apple-pill-sm" id="resetProgressBtn" type="button" title="Clear saved progress">Reset</button>
+        <button class="apple-hamburger" id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="apple-scroll-progress" id="scrollProgress"></div>
+  </header>
+
+  <div id="subnavSlot"></div>
+
+  <div class="apple-nav-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="apple-nav-drawer-inner" id="mobileDrawerInner"></div>
+  </div>
+
+  <main id="mainContent"></main>
+
+  <!-- Spotlight Search Modal -->
+  <div class="apple-modal" id="searchModal" role="dialog" aria-modal="true" aria-label="Quick Topic Search">
+    <div class="apple-modal-card search-modal-card">
+      <div class="search-modal-bar">
+        <span class="search-modal-icon" aria-hidden="true">🔍</span>
+        <input type="search" id="searchInput" class="search-modal-input" placeholder="Search skills, identities, k-method, UT types..." autocomplete="off">
+        <button class="apple-pill-btn apple-pill-subtle apple-pill-sm" id="closeSearchBtn" type="button">Esc</button>
+      </div>
+      <div class="search-results-list" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Study Diagram Lightbox -->
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Zoomed study diagram">
+    <div class="lightbox-sheet">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+        <strong id="lightboxTitle" style="font-size:15px">Study Diagram</strong>
+        <button class="apple-pill-btn apple-pill-subtle apple-pill-sm" id="lightboxCloseBtn" type="button">✕ Close</button>
+      </div>
+      <img id="lightboxImg" src="" alt="Zoomed study diagram">
+    </div>
+  </div>
+
+  <!-- Classic script tags (no ES modules) so file:// and HTTP both work cleanly -->
+  <script src="data/chapters-meta.js"></script>
+  <script src="data/ch2.js"></script>
+  <script src="data/ch3.js"></script>
+  <script src="data/ch4.js"></script>
+  <script src="data/ch5.js"></script>
+  <script src="data/ch7.js"></script>
+  <script src="data/ch8.js"></script>
+  <script src="data/assets-inline.js"></script>
+  <script src="labs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
